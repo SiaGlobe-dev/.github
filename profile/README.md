@@ -1,3 +1,5 @@
+🌐 **RU** · [EN](https://github.com/SiaGlobe-dev/.github/blob/main/profile/README.en.md) · [ZH](https://github.com/SiaGlobe-dev/.github/blob/main/profile/README.zh.md)
+
 # Экосистема SiaGlobe / SiaPLC
 
 Локальные детерминированные инструменты для промышленной автоматизации, визуальных пультов управления и системных задач. Без облаков, подписок и привязки к внешним сервисам.
