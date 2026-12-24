@@ -1,0 +1,45 @@
+🌐 [RU](https://github.com/SiaGlobe-dev/.github/blob/main/profile/README.md) · [EN](https://github.com/SiaGlobe-dev/.github/blob/main/profile/README.en.md) · **ZH**
+
+# SiaGlobe / SiaPLC 生态系统
+
+面向工业自动化、可视化控制面板与系统任务的本地化确定性工具。无云端、无订阅、不依赖外部服务。
+
+🌐 **项目网站：** [siaplc.ru](https://siaplc.ru) · 💬 **社区：** [vk.ru/siaplc](https://vk.ru/siaplc) · 📄 **许可证：** MIT · **作者：** Elena Me
+
+## SiaPLC 核心程序
+
+| 程序 | 用途 | 技术栈 |
+|---|---|---|
+| **[SiaPLC-FBD-Mini](https://github.com/SiaGlobe-dev/SiaPLC-FBD-Mini)** · [发布版本](https://github.com/SiaGlobe-dev/SiaPLC-FBD-Mini/releases) | FBD 逻辑图可视化编辑器、台架逻辑调试与 ESP32-S3 固件烧录 | C# / Avalonia / C++ |
+| **[SiaPLC-HMI-Mini](https://github.com/SiaGlobe-dev/SiaPLC-HMI-Mini)** · [发布版本](https://github.com/SiaGlobe-dev/SiaPLC-HMI-Mini/releases) | 面向 PC、平板电脑和智能手机的 HMI 操作面板可视化编辑器 | C# / Avalonia / Web |
+| **[SiaPLC-Flasher](https://github.com/SiaGlobe-dev/SiaPLC-Flasher)** · [发布版本](https://github.com/SiaGlobe-dev/SiaPLC-Flasher/releases) | ESP32 / ESP32-S3 烧录、通过 NVS 配置 Wi-Fi 及串口监视器 | C# / Avalonia |
+| **[SiaPLC-Atlas](https://github.com/SiaGlobe-dev/SiaPLC-Atlas)** · [发布版本](https://github.com/SiaGlobe-dev/SiaPLC-Atlas/releases) | FBD 功能块技术资料与 HMI 控件的交互式参考手册 | C# / Web |
+| **[SiaPLC-AiStudio](https://github.com/SiaGlobe-dev/SiaPLC-AiStudio)** · [发布版本](https://github.com/SiaGlobe-dev/SiaPLC-AiStudio/releases) | 本地项目需求、设备与方案辅助生成工具 | C# / Avalonia |
+
+## SiaGlobe 系统工具
+
+| 程序 | 用途 | 技术栈 |
+|---|---|---|
+| **SiaTaskRun** | 本地任务、脚本与语音提醒调度器 | C# / Avalonia |
+| **SiaEdit** | 生态系统轻量级文本与代码编辑器 | C# / Avalonia |
+| **[SiaAI-Status](https://github.com/SiaGlobe-dev/SiaAI-Status)** · [发布版本](https://github.com/SiaGlobe-dev/SiaAI-Status/releases) | 本地智能体状态与系统通知监视器 | C# / Avalonia |
+| **[SiaMotion](https://github.com/SiaGlobe-dev/SiaMotion)** · [发布版本](https://github.com/SiaGlobe-dev/SiaMotion/releases) | 将窗口客户区录制为动画 WebP | C# / Avalonia |
+| **SiaBlank** | SiaGlobe 程序的标准外壳（标准 №1 和 №2） | C# / Avalonia |
+
+## 智能家居（SiaGlobeHome）
+
+| 程序 | 用途 | 技术栈 |
+|---|---|---|
+| **SiaGlobeHome** | 家庭环境本地集成与自动化核心 | Rust / Windows |
+
+## 生态系统通用标准
+
+- **4 种视觉主题：** LUMA-1（暖色浅色）、VECTRA-9（深色石墨）、KIBER-7（冷色浅色）、QUBIT-11（深色蓝调）。
+- **3 种界面语言：** 俄语（RU）、English（EN）、中文（ZH）。
+- **确定性：** 开放的 JSON 技术资料与模板——相同输入始终产生一致结果。
+
+## 仓库主题标签
+
+- [`siaglobe`](https://github.com/orgs/SiaGlobe-dev/repositories?q=topic%3Asiaglobe) — 整个生态系统。
+- [`siaplc-core`](https://github.com/orgs/SiaGlobe-dev/repositories?q=topic%3Asiaplc-core) — SiaPLC 核心程序。
+- [`siaglobe-tools`](https://github.com/orgs/SiaGlobe-dev/repositories?q=topic%3Asiaglobe-tools) — 系统与桌面实用工具。
