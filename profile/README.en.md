@@ -1,0 +1,45 @@
+🌐 [RU](https://github.com/SiaGlobe-dev/.github/blob/main/profile/README.md) · **EN** · [ZH](https://github.com/SiaGlobe-dev/.github/blob/main/profile/README.zh.md)
+
+# SiaGlobe / SiaPLC Ecosystem
+
+Local deterministic tools for industrial automation, visual control panels and system tasks. No cloud, subscriptions or dependency on external services.
+
+🌐 **Project website:** [siaplc.ru](https://siaplc.ru) · 💬 **Community:** [vk.ru/siaplc](https://vk.ru/siaplc) · 📄 **License:** MIT · **Author:** Elena Me
+
+## Core SiaPLC Applications
+
+| Program | Purpose | Stack |
+|---|---|---|
+| **[SiaPLC-FBD-Mini](https://github.com/SiaGlobe-dev/SiaPLC-FBD-Mini)** · [releases](https://github.com/SiaGlobe-dev/SiaPLC-FBD-Mini/releases) | Visual FBD diagram editor, bench logic debugging and ESP32-S3 firmware builder | C# / Avalonia / C++ |
+| **[SiaPLC-HMI-Mini](https://github.com/SiaGlobe-dev/SiaPLC-HMI-Mini)** · [releases](https://github.com/SiaGlobe-dev/SiaPLC-HMI-Mini/releases) | Visual operator panel editor for PC, tablet and smartphone | C# / Avalonia / Web |
+| **[SiaPLC-Flasher](https://github.com/SiaGlobe-dev/SiaPLC-Flasher)** · [releases](https://github.com/SiaGlobe-dev/SiaPLC-Flasher/releases) | ESP32 / ESP32-S3 flashing, Wi-Fi setup through NVS and a Serial monitor | C# / Avalonia |
+| **[SiaPLC-Atlas](https://github.com/SiaGlobe-dev/SiaPLC-Atlas)** · [releases](https://github.com/SiaGlobe-dev/SiaPLC-Atlas/releases) | Interactive reference for FBD block passports and HMI widgets | C# / Web |
+| **[SiaPLC-AiStudio](https://github.com/SiaGlobe-dev/SiaPLC-AiStudio)** · [releases](https://github.com/SiaGlobe-dev/SiaPLC-AiStudio/releases) | Local assistant for project requirements, hardware and wiring diagrams | C# / Avalonia |
+
+## System Utilities (SiaGlobe)
+
+| Program | Purpose | Stack |
+|---|---|---|
+| **SiaTaskRun** | Local scheduler for tasks, scripts and voice reminders | C# / Avalonia |
+| **SiaEdit** | Lightweight text and code editor for the ecosystem | C# / Avalonia |
+| **[SiaAI-Status](https://github.com/SiaGlobe-dev/SiaAI-Status)** · [releases](https://github.com/SiaGlobe-dev/SiaAI-Status/releases) | Status monitor for local agents and system notifications | C# / Avalonia |
+| **[SiaMotion](https://github.com/SiaGlobe-dev/SiaMotion)** · [releases](https://github.com/SiaGlobe-dev/SiaMotion/releases) | Records a window client area to animated WebP | C# / Avalonia |
+| **SiaBlank** | Reference application shell for SiaGlobe programs (Standards #1 and #2) | C# / Avalonia |
+
+## Smart Home (SiaGlobeHome)
+
+| Program | Purpose | Stack |
+|---|---|---|
+| **SiaGlobeHome** | Local integration and automation core for the home environment | Rust / Windows |
+
+## Shared Ecosystem Standards
+
+- **4 visual themes:** LUMA-1 (warm light), VECTRA-9 (dark graphite), KIBER-7 (cool light), QUBIT-11 (dark blue).
+- **3 interface languages:** Russian (RU), English (EN), 中文 (ZH).
+- **Determinism:** open JSON passports and templates — the same input always produces the same result.
+
+## Repository Topics
+
+- [`siaglobe`](https://github.com/orgs/SiaGlobe-dev/repositories?q=topic%3Asiaglobe) — the whole ecosystem.
+- [`siaplc-core`](https://github.com/orgs/SiaGlobe-dev/repositories?q=topic%3Asiaplc-core) — core SiaPLC applications.
+- [`siaglobe-tools`](https://github.com/orgs/SiaGlobe-dev/repositories?q=topic%3Asiaglobe-tools) — system and desktop utilities.
