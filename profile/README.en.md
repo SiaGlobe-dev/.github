@@ -23,6 +23,7 @@ Local deterministic tools for industrial automation, visual control panels and s
 | **[SiaTaskRun](https://github.com/SiaGlobe-dev/SiaTaskRun)** · [releases](https://github.com/SiaGlobe-dev/SiaTaskRun/releases) | Local scheduler for tasks, scripts and voice reminders | C# / Avalonia |
 | **SiaEdit** | Lightweight text and code editor for the ecosystem | C# / Avalonia |
 | **[SiaAI-Status](https://github.com/SiaGlobe-dev/SiaAI-Status)** · [releases](https://github.com/SiaGlobe-dev/SiaAI-Status/releases) | Status monitor for local agents and system notifications | C# / Avalonia |
+| **[SiaUpdater](https://github.com/SiaGlobe-dev/SiaUpdater)** · [releases](https://github.com/SiaGlobe-dev/SiaUpdater/releases) | Unified update window for SiaGlobe programs: GitHub, Sia Store and fallback delivery | C# / WinForms |
 | **[SiaMotion](https://github.com/SiaGlobe-dev/SiaMotion)** · [releases](https://github.com/SiaGlobe-dev/SiaMotion/releases) | Records a window client area to animated WebP | C# / Avalonia |
 | **SiaBlank** | Reference application shell for SiaGlobe programs (Standards #1 and #2) | C# / Avalonia |
 
