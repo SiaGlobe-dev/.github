@@ -25,7 +25,7 @@
 | **[SiaAI-Status](https://github.com/SiaGlobe-dev/SiaAI-Status)** · [发布版本](https://github.com/SiaGlobe-dev/SiaAI-Status/releases) | 本地智能体状态与系统通知监视器 | C# / Avalonia |
 | **[SiaUpdater](https://github.com/SiaGlobe-dev/SiaUpdater)** · [发布版本](https://github.com/SiaGlobe-dev/SiaUpdater/releases) | SiaGlobe 程序统一更新窗口：GitHub、Sia Store 与备用下载 | C# / WinForms |
 | **[SiaMotion](https://github.com/SiaGlobe-dev/SiaMotion)** · [发布版本](https://github.com/SiaGlobe-dev/SiaMotion/releases) | 将窗口客户区录制为动画 WebP | C# / Avalonia |
-| **SiaBlank** | SiaGlobe 程序的标准外壳（标准 №1 和 №2） | C# / Avalonia |
+| **[SiaBlank](https://github.com/SiaGlobe-dev/SiaBlank)** · [发布版本](https://github.com/SiaGlobe-dev/SiaBlank/releases) | SiaGlobe 程序的标准外壳（标准 №1 和 №2） | C# / Avalonia |
 
 ## 智能家居（SiaGlobeHome）
 
