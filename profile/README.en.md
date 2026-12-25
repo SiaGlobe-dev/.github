@@ -20,7 +20,7 @@ Local deterministic tools for industrial automation, visual control panels and s
 
 | Program | Purpose | Stack |
 |---|---|---|
-| **SiaTaskRun** | Local scheduler for tasks, scripts and voice reminders | C# / Avalonia |
+| **[SiaTaskRun](https://github.com/SiaGlobe-dev/SiaTaskRun)** · [releases](https://github.com/SiaGlobe-dev/SiaTaskRun/releases) | Local scheduler for tasks, scripts and voice reminders | C# / Avalonia |
 | **SiaEdit** | Lightweight text and code editor for the ecosystem | C# / Avalonia |
 | **[SiaAI-Status](https://github.com/SiaGlobe-dev/SiaAI-Status)** · [releases](https://github.com/SiaGlobe-dev/SiaAI-Status/releases) | Status monitor for local agents and system notifications | C# / Avalonia |
 | **[SiaMotion](https://github.com/SiaGlobe-dev/SiaMotion)** · [releases](https://github.com/SiaGlobe-dev/SiaMotion/releases) | Records a window client area to animated WebP | C# / Avalonia |
