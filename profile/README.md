@@ -6,7 +6,7 @@
 
 🌐 **Сайт проекта:** [siaplc.ru](https://siaplc.ru) · 💬 **Сообщество:** [vk.ru/siaplc](https://vk.ru/siaplc) · 📄 **Лицензия:** MIT · **Автор:** Elena Me
 
-## Основные программы (SiaPLC)
+## Основные программы (SiaPLC) — [SiaSetup-SiaPLC.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup-SiaPLC.exe)
 
 | Программа | Назначение | Стек |
 |---|---|---|
@@ -16,7 +16,7 @@
 | **[SiaPLC-Atlas](https://github.com/SiaGlobe-dev/SiaPLC-Atlas)** · [релизы](https://github.com/SiaGlobe-dev/SiaPLC-Atlas/releases) | Интерактивный справочник по паспортам блоков FBD и виджетам HMI | C# / Web |
 | **[SiaPLC-AiStudio](https://github.com/SiaGlobe-dev/SiaPLC-AiStudio)** · [релизы](https://github.com/SiaGlobe-dev/SiaPLC-AiStudio/releases) | Локальный помощник подготовки требований, оборудования и схемы проекта | C# / Avalonia |
 
-## Системные утилиты (SiaGlobe)
+## Системные утилиты (SiaGlobe) — [SiaSetup-Utils-SiaGlobe.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup-Utils-SiaGlobe.exe)
 
 | Программа | Назначение | Стек |
 |---|---|---|
@@ -24,7 +24,7 @@
 | **[SiaAI-Status](https://github.com/SiaGlobe-dev/SiaAI-Status)** · [релизы](https://github.com/SiaGlobe-dev/SiaAI-Status/releases) | Монитор статуса локальных агентов и системных уведомлений | C# / Avalonia |
 | **[SiaBlank](https://github.com/SiaGlobe-dev/SiaBlank)** · [релизы](https://github.com/SiaGlobe-dev/SiaBlank/releases) | Эталонная оболочка программ SiaGlobe (Стандарты №1 и №2) | C# / Avalonia |
 
-## Пользовательские утилиты
+## Пользовательские утилиты — [SiaSetup-Utils-User.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup-Utils-User.exe)
 
 | Программа | Назначение | Стек |
 |---|---|---|

@@ -6,7 +6,7 @@
 
 🌐 **项目网站：** [siaplc.ru](https://siaplc.ru) · 💬 **社区：** [vk.ru/siaplc](https://vk.ru/siaplc) · 📄 **许可证：** MIT · **作者：** Elena Me
 
-## SiaPLC 核心程序
+## SiaPLC 核心程序 — [SiaSetup-SiaPLC.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup-SiaPLC.exe)
 
 | 程序 | 用途 | 技术栈 |
 |---|---|---|
@@ -16,7 +16,7 @@
 | **[SiaPLC-Atlas](https://github.com/SiaGlobe-dev/SiaPLC-Atlas)** · [发布版本](https://github.com/SiaGlobe-dev/SiaPLC-Atlas/releases) | FBD 功能块技术资料与 HMI 控件的交互式参考手册 | C# / Web |
 | **[SiaPLC-AiStudio](https://github.com/SiaGlobe-dev/SiaPLC-AiStudio)** · [发布版本](https://github.com/SiaGlobe-dev/SiaPLC-AiStudio/releases) | 本地项目需求、设备与方案辅助生成工具 | C# / Avalonia |
 
-## SiaGlobe 系统工具
+## SiaGlobe 系统工具 — [SiaSetup-Utils-SiaGlobe.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup-Utils-SiaGlobe.exe)
 
 | 程序 | 用途 | 技术栈 |
 |---|---|---|
@@ -24,7 +24,7 @@
 | **[SiaAI-Status](https://github.com/SiaGlobe-dev/SiaAI-Status)** · [发布版本](https://github.com/SiaGlobe-dev/SiaAI-Status/releases) | 本地智能体状态与系统通知监视器 | C# / Avalonia |
 | **[SiaBlank](https://github.com/SiaGlobe-dev/SiaBlank)** · [发布版本](https://github.com/SiaGlobe-dev/SiaBlank/releases) | SiaGlobe 程序的标准外壳（标准 №1 和 №2） | C# / Avalonia |
 
-## 用户工具
+## 用户工具 — [SiaSetup-Utils-User.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup-Utils-User.exe)
 
 | 程序 | 用途 | 技术栈 |
 |---|---|---|

@@ -6,7 +6,7 @@ Local deterministic tools for industrial automation, visual control panels and s
 
 🌐 **Project website:** [siaplc.ru](https://siaplc.ru) · 💬 **Community:** [vk.ru/siaplc](https://vk.ru/siaplc) · 📄 **License:** MIT · **Author:** Elena Me
 
-## Core SiaPLC Applications
+## Core SiaPLC Applications — [SiaSetup-SiaPLC.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup-SiaPLC.exe)
 
 | Program | Purpose | Stack |
 |---|---|---|
@@ -16,7 +16,7 @@ Local deterministic tools for industrial automation, visual control panels and s
 | **[SiaPLC-Atlas](https://github.com/SiaGlobe-dev/SiaPLC-Atlas)** · [releases](https://github.com/SiaGlobe-dev/SiaPLC-Atlas/releases) | Interactive reference for FBD block passports and HMI widgets | C# / Web |
 | **[SiaPLC-AiStudio](https://github.com/SiaGlobe-dev/SiaPLC-AiStudio)** · [releases](https://github.com/SiaGlobe-dev/SiaPLC-AiStudio/releases) | Local assistant for project requirements, hardware and wiring diagrams | C# / Avalonia |
 
-## System Utilities (SiaGlobe)
+## System Utilities (SiaGlobe) — [SiaSetup-Utils-SiaGlobe.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup-Utils-SiaGlobe.exe)
 
 | Program | Purpose | Stack |
 |---|---|---|
@@ -24,7 +24,7 @@ Local deterministic tools for industrial automation, visual control panels and s
 | **[SiaAI-Status](https://github.com/SiaGlobe-dev/SiaAI-Status)** · [releases](https://github.com/SiaGlobe-dev/SiaAI-Status/releases) | Status monitor for local agents and system notifications | C# / Avalonia |
 | **[SiaBlank](https://github.com/SiaGlobe-dev/SiaBlank)** · [releases](https://github.com/SiaGlobe-dev/SiaBlank/releases) | Reference application shell for SiaGlobe programs (Standards #1 and #2) | C# / Avalonia |
 
-## User Utilities
+## User Utilities — [SiaSetup-Utils-User.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup-Utils-User.exe)
 
 | Program | Purpose | Stack |
 |---|---|---|
