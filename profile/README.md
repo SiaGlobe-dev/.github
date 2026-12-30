@@ -20,12 +20,17 @@
 
 | Программа | Назначение | Стек |
 |---|---|---|
+| **[SiaSetup](https://github.com/SiaGlobe-dev/SiaSetup)** · [релизы](https://github.com/SiaGlobe-dev/SiaSetup/releases) | Автономный установщик и менеджер обновлений программ SiaGlobe (работает без .NET) | Rust · Win32 |
+| **[SiaAI-Status](https://github.com/SiaGlobe-dev/SiaAI-Status)** · [релизы](https://github.com/SiaGlobe-dev/SiaAI-Status/releases) | Монитор статуса локальных агентов и системных уведомлений | C# / Avalonia |
+| **[SiaBlank](https://github.com/SiaGlobe-dev/SiaBlank)** · [релизы](https://github.com/SiaGlobe-dev/SiaBlank/releases) | Эталонная оболочка программ SiaGlobe (Стандарты №1 и №2) | C# / Avalonia |
+
+## Пользовательские утилиты
+
+| Программа | Назначение | Стек |
+|---|---|---|
 | **[SiaTaskRun](https://github.com/SiaGlobe-dev/SiaTaskRun)** · [релизы](https://github.com/SiaGlobe-dev/SiaTaskRun/releases) | Локальный планировщик задач, скриптов и голосовых напоминаний | C# / Avalonia |
 | **SiaEdit** | Лёгкий текстовый и кодовый редактор экосистемы | C# / Avalonia |
-| **[SiaAI-Status](https://github.com/SiaGlobe-dev/SiaAI-Status)** · [релизы](https://github.com/SiaGlobe-dev/SiaAI-Status/releases) | Монитор статуса локальных агентов и системных уведомлений | C# / Avalonia |
-| **[SiaUpdater](https://github.com/SiaGlobe-dev/SiaUpdater)** · [релизы](https://github.com/SiaGlobe-dev/SiaUpdater/releases) | Единое окно обновления программ SiaGlobe: GitHub, Sia Store и резервная доставка | C# / WinForms |
 | **[SiaMotion](https://github.com/SiaGlobe-dev/SiaMotion)** · [релизы](https://github.com/SiaGlobe-dev/SiaMotion/releases) | Запись клиентской области окна в анимированный WebP | C# / Avalonia |
-| **[SiaBlank](https://github.com/SiaGlobe-dev/SiaBlank)** · [релизы](https://github.com/SiaGlobe-dev/SiaBlank/releases) | Эталонная оболочка программ SiaGlobe (Стандарты №1 и №2) | C# / Avalonia |
 
 ## Умный дом (SiaGlobeHome)
 
