@@ -29,7 +29,7 @@
 | 程序 | 用途 | 技术栈 |
 |---|---|---|
 | **[SiaTaskRun](https://github.com/SiaGlobe-dev/SiaTaskRun)** · [发布版本](https://github.com/SiaGlobe-dev/SiaTaskRun/releases) | 本地任务、脚本与语音提醒调度器 | C# / Avalonia |
-| **SiaEdit** | 生态系统轻量级文本与代码编辑器 | C# / Avalonia |
+| **[SiaEdit](https://github.com/SiaGlobe-dev/SiaEdit)** · [发布版本](https://github.com/SiaGlobe-dev/SiaEdit/releases) | 生态系统轻量级文本与代码编辑器 | C# / Avalonia |
 | **[SiaMotion](https://github.com/SiaGlobe-dev/SiaMotion)** · [发布版本](https://github.com/SiaGlobe-dev/SiaMotion/releases) | 将窗口客户区录制为动画 WebP | C# / Avalonia |
 
 ## 智能家居（SiaGlobeHome）

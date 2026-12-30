@@ -29,7 +29,7 @@
 | Программа | Назначение | Стек |
 |---|---|---|
 | **[SiaTaskRun](https://github.com/SiaGlobe-dev/SiaTaskRun)** · [релизы](https://github.com/SiaGlobe-dev/SiaTaskRun/releases) | Локальный планировщик задач, скриптов и голосовых напоминаний | C# / Avalonia |
-| **SiaEdit** | Лёгкий текстовый и кодовый редактор экосистемы | C# / Avalonia |
+| **[SiaEdit](https://github.com/SiaGlobe-dev/SiaEdit)** · [релизы](https://github.com/SiaGlobe-dev/SiaEdit/releases) | Лёгкий текстовый и кодовый редактор экосистемы | C# / Avalonia |
 | **[SiaMotion](https://github.com/SiaGlobe-dev/SiaMotion)** · [релизы](https://github.com/SiaGlobe-dev/SiaMotion/releases) | Запись клиентской области окна в анимированный WebP | C# / Avalonia |
 
 ## Умный дом (SiaGlobeHome)
