@@ -32,6 +32,15 @@
 | **[SiaEdit](https://github.com/SiaGlobe-dev/SiaEdit)** · [релизы](https://github.com/SiaGlobe-dev/SiaEdit/releases) | Лёгкий текстовый и кодовый редактор экосистемы | C# / Avalonia |
 | **[SiaMotion](https://github.com/SiaGlobe-dev/SiaMotion)** · [релизы](https://github.com/SiaGlobe-dev/SiaMotion/releases) | Запись клиентской области окна в анимированный WebP | C# / Avalonia |
 
+## CORE-SIADESK — [SiaSetup-CORE-SIADESK.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup-CORE-SIADESK.exe)
+
+| Программа | Назначение | Стек |
+|---|---|---|
+| **[SiaDeskClient](https://github.com/SiaGlobe-dev/SiaDeskClient)** · [релизы](https://github.com/SiaGlobe-dev/SiaDeskClient/releases) | Клиент удалённого рабочего стола SiaDesk: адресная книга, экран, ввод и буфер обмена | C# / Avalonia |
+| **[SiaDeskServer](https://github.com/SiaGlobe-dev/SiaDeskServer)** · [релизы](https://github.com/SiaGlobe-dev/SiaDeskServer/releases) | Пульт службы SiaDesk: доступ, захват экрана, сеть, журналы и буфер обмена | C# / Avalonia |
+| **[SiaDeskService](https://github.com/SiaGlobe-dev/SiaDeskService)** · [релизы](https://github.com/SiaGlobe-dev/SiaDeskService/releases) | Служба Windows для захвата экрана и удалённого ввода SiaDesk | Rust / Win32 |
+| **[SiaDeskAndroid](https://github.com/SiaGlobe-dev/SiaDeskAndroid)** · [релизы](https://github.com/SiaGlobe-dev/SiaDeskAndroid/releases) | Мобильная адресная книга SiaDesk: компьютеры, папки, поиск и быстрый вход | Android / APK |
+
 ## Умный дом (SiaGlobeHome)
 
 | Программа | Назначение | Стек |

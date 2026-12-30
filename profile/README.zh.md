@@ -32,6 +32,15 @@
 | **[SiaEdit](https://github.com/SiaGlobe-dev/SiaEdit)** · [发布版本](https://github.com/SiaGlobe-dev/SiaEdit/releases) | 生态系统轻量级文本与代码编辑器 | C# / Avalonia |
 | **[SiaMotion](https://github.com/SiaGlobe-dev/SiaMotion)** · [发布版本](https://github.com/SiaGlobe-dev/SiaMotion/releases) | 将窗口客户区录制为动画 WebP | C# / Avalonia |
 
+## CORE-SIADESK — [SiaSetup-CORE-SIADESK.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup-CORE-SIADESK.exe)
+
+| 程序 | 用途 | 技术栈 |
+|---|---|---|
+| **[SiaDeskClient](https://github.com/SiaGlobe-dev/SiaDeskClient)** · [发布版本](https://github.com/SiaGlobe-dev/SiaDeskClient/releases) | SiaDesk 远程桌面客户端：地址簿、屏幕、输入和剪贴板 | C# / Avalonia |
+| **[SiaDeskServer](https://github.com/SiaGlobe-dev/SiaDeskServer)** · [发布版本](https://github.com/SiaGlobe-dev/SiaDeskServer/releases) | SiaDesk 服务控制台：访问、屏幕捕获、网络、日志和剪贴板 | C# / Avalonia |
+| **[SiaDeskService](https://github.com/SiaGlobe-dev/SiaDeskService)** · [发布版本](https://github.com/SiaGlobe-dev/SiaDeskService/releases) | SiaDesk 的 Windows 屏幕捕获与远程输入服务 | Rust / Win32 |
+| **[SiaDeskAndroid](https://github.com/SiaGlobe-dev/SiaDeskAndroid)** · [发布版本](https://github.com/SiaGlobe-dev/SiaDeskAndroid/releases) | SiaDesk 移动地址簿：计算机、文件夹、搜索和快速连接 | Android / APK |
+
 ## 智能家居（SiaGlobeHome）
 
 | 程序 | 用途 | 技术栈 |

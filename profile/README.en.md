@@ -32,6 +32,15 @@ Local deterministic tools for industrial automation, visual control panels and s
 | **[SiaEdit](https://github.com/SiaGlobe-dev/SiaEdit)** · [releases](https://github.com/SiaGlobe-dev/SiaEdit/releases) | Lightweight text and code editor for the ecosystem | C# / Avalonia |
 | **[SiaMotion](https://github.com/SiaGlobe-dev/SiaMotion)** · [releases](https://github.com/SiaGlobe-dev/SiaMotion/releases) | Records a window client area to animated WebP | C# / Avalonia |
 
+## CORE-SIADESK — [SiaSetup-CORE-SIADESK.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup-CORE-SIADESK.exe)
+
+| Program | Purpose | Stack |
+|---|---|---|
+| **[SiaDeskClient](https://github.com/SiaGlobe-dev/SiaDeskClient)** · [releases](https://github.com/SiaGlobe-dev/SiaDeskClient/releases) | SiaDesk remote desktop client: address book, screen, input and clipboard | C# / Avalonia |
+| **[SiaDeskServer](https://github.com/SiaGlobe-dev/SiaDeskServer)** · [releases](https://github.com/SiaGlobe-dev/SiaDeskServer/releases) | SiaDesk service console: access, screen capture, network, logs and clipboard | C# / Avalonia |
+| **[SiaDeskService](https://github.com/SiaGlobe-dev/SiaDeskService)** · [releases](https://github.com/SiaGlobe-dev/SiaDeskService/releases) | Windows service for SiaDesk screen capture and remote input | Rust / Win32 |
+| **[SiaDeskAndroid](https://github.com/SiaGlobe-dev/SiaDeskAndroid)** · [releases](https://github.com/SiaGlobe-dev/SiaDeskAndroid/releases) | SiaDesk mobile address book: computers, folders, search and quick connect | Android / APK |
+
 ## Smart Home (SiaGlobeHome)
 
 | Program | Purpose | Stack |
