@@ -28,6 +28,7 @@ Local deterministic tools for industrial automation, visual control panels and s
 
 | Program | Purpose | Stack |
 |---|---|---|
+| **[SiaTaskClock](https://github.com/SiaGlobe-dev/SiaTaskClock)** · [releases](https://github.com/SiaGlobe-dev/SiaTaskClock/releases) | Floating clock and weather panel over the taskbar with an editor and calendar | C# / Avalonia |
 | **[SiaTaskRun](https://github.com/SiaGlobe-dev/SiaTaskRun)** · [releases](https://github.com/SiaGlobe-dev/SiaTaskRun/releases) | Local scheduler for tasks, scripts and voice reminders | C# / Avalonia |
 | **[SiaEdit](https://github.com/SiaGlobe-dev/SiaEdit)** · [releases](https://github.com/SiaGlobe-dev/SiaEdit/releases) | Lightweight text and code editor for the ecosystem | C# / Avalonia |
 | **[SiaMotion](https://github.com/SiaGlobe-dev/SiaMotion)** · [releases](https://github.com/SiaGlobe-dev/SiaMotion/releases) | Records a window client area to animated WebP | C# / Avalonia |

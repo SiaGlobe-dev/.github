@@ -28,6 +28,7 @@
 
 | Программа | Назначение | Стек |
 |---|---|---|
+| **[SiaTaskClock](https://github.com/SiaGlobe-dev/SiaTaskClock)** · [релизы](https://github.com/SiaGlobe-dev/SiaTaskClock/releases) | Плавающая панель часов и погоды поверх панели задач с редактором и календарём | C# / Avalonia |
 | **[SiaTaskRun](https://github.com/SiaGlobe-dev/SiaTaskRun)** · [релизы](https://github.com/SiaGlobe-dev/SiaTaskRun/releases) | Локальный планировщик задач, скриптов и голосовых напоминаний | C# / Avalonia |
 | **[SiaEdit](https://github.com/SiaGlobe-dev/SiaEdit)** · [релизы](https://github.com/SiaGlobe-dev/SiaEdit/releases) | Лёгкий текстовый и кодовый редактор экосистемы | C# / Avalonia |
 | **[SiaMotion](https://github.com/SiaGlobe-dev/SiaMotion)** · [релизы](https://github.com/SiaGlobe-dev/SiaMotion/releases) | Запись клиентской области окна в анимированный WebP | C# / Avalonia |
