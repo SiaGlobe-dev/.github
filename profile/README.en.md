@@ -6,7 +6,7 @@ Local deterministic tools for industrial automation, visual control panels and s
 
 🌐 **Project website:** [siaplc.ru](https://siaplc.ru) · 💬 **Community:** [vk.ru/siaplc](https://vk.ru/siaplc) · 📄 **License:** MIT · **Author:** Elena Me
 
-## Core SiaPLC Applications — [SiaSetup-SiaPLC.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup-SiaPLC.exe)
+## Core SiaPLC Applications — [SiaSetup.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup.exe)
 
 | Program | Purpose | Stack |
 |---|---|---|
@@ -15,16 +15,18 @@ Local deterministic tools for industrial automation, visual control panels and s
 | **[SiaPLC-Flasher](https://github.com/SiaGlobe-dev/SiaPLC-Flasher)** · [releases](https://github.com/SiaGlobe-dev/SiaPLC-Flasher/releases) | ESP32 / ESP32-S3 flashing, Wi-Fi setup through NVS and a Serial monitor | C# / Avalonia |
 | **[SiaPLC-Atlas](https://github.com/SiaGlobe-dev/SiaPLC-Atlas)** · [releases](https://github.com/SiaGlobe-dev/SiaPLC-Atlas/releases) | Interactive reference for FBD block passports and HMI widgets | C# / Web |
 | **[SiaPLC-AiStudio](https://github.com/SiaGlobe-dev/SiaPLC-AiStudio)** · [releases](https://github.com/SiaGlobe-dev/SiaPLC-AiStudio/releases) | Local assistant for project requirements, hardware and wiring diagrams | C# / Avalonia |
+| **[SiaPLC-Map](https://github.com/SiaGlobe-dev/SiaPLC-Map)** · [releases](https://github.com/SiaGlobe-dev/SiaPLC-Map/releases) | Editor of thematic diagrams for products, projects and teams: cards, roles, stages and connections | C# / Avalonia |
 
-## System Utilities (SiaGlobe) — [SiaSetup-Utils-SiaGlobe.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup-Utils-SiaGlobe.exe)
+## System Utilities (SiaGlobe) — [SiaSetup.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup.exe)
 
 | Program | Purpose | Stack |
 |---|---|---|
 | **[SiaSetup](https://github.com/SiaGlobe-dev/SiaSetup)** · [releases](https://github.com/SiaGlobe-dev/SiaSetup/releases) | Standalone installer and update manager for SiaGlobe programs (works without .NET) | Rust · Win32 |
 | **[SiaAI-Status](https://github.com/SiaGlobe-dev/SiaAI-Status)** · [releases](https://github.com/SiaGlobe-dev/SiaAI-Status/releases) | Status monitor for local agents and system notifications | C# / Avalonia |
 | **[SiaBlank](https://github.com/SiaGlobe-dev/SiaBlank)** · [releases](https://github.com/SiaGlobe-dev/SiaBlank/releases) | Reference application shell for SiaGlobe programs (Standards #1 and #2) | C# / Avalonia |
+| **[SiaMirror](https://github.com/SiaGlobe-dev/SiaMirror)** · [releases](https://github.com/SiaGlobe-dev/SiaMirror/releases) | SiaGlobe backup mirror: central source, receivers and archive storage on an HDD | C# / Avalonia |
 
-## User Utilities — [SiaSetup-Utils-User.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup-Utils-User.exe)
+## User Utilities — [SiaSetup.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup.exe)
 
 | Program | Purpose | Stack |
 |---|---|---|
@@ -32,8 +34,17 @@ Local deterministic tools for industrial automation, visual control panels and s
 | **[SiaTaskRun](https://github.com/SiaGlobe-dev/SiaTaskRun)** · [releases](https://github.com/SiaGlobe-dev/SiaTaskRun/releases) | Local scheduler for tasks, scripts and voice reminders | C# / Avalonia |
 | **[SiaEdit](https://github.com/SiaGlobe-dev/SiaEdit)** · [releases](https://github.com/SiaGlobe-dev/SiaEdit/releases) | Lightweight text and code editor for the ecosystem | C# / Avalonia |
 | **[SiaMotion](https://github.com/SiaGlobe-dev/SiaMotion)** · [releases](https://github.com/SiaGlobe-dev/SiaMotion/releases) | Records a window client area to animated WebP | C# / Avalonia |
+| **[SiaMaxStart](https://github.com/SiaGlobe-dev/SiaMaxStart)** · [releases](https://github.com/SiaGlobe-dev/SiaMaxStart/releases) | Launches MAX and keeps it in the tray; can start automatically with Windows | C# / Avalonia |
+| **[SiaNumLockOn](https://github.com/SiaGlobe-dev/SiaNumLockOn)** · [releases](https://github.com/SiaGlobe-dev/SiaNumLockOn/releases) | Num Lock watchdog: turns the key back on and lives in the tray | C# / Avalonia |
+| **[SiaZapretYoutube](https://github.com/SiaGlobe-dev/SiaZapretYoutube)** · [releases](https://github.com/SiaGlobe-dev/SiaZapretYoutube/releases) | Manages the zapret service: YouTube throttling bypass profiles, start and stop | C# / Avalonia |
+| **[SiaScreens](https://github.com/SiaGlobe-dev/SiaScreens)** · [releases](https://github.com/SiaGlobe-dev/SiaScreens/releases) | Screenshots on change: saves a frame only when the screen changes | C# / Avalonia |
+| **[SiaPogoda](https://github.com/SiaGlobe-dev/SiaPogoda)** · [releases](https://github.com/SiaGlobe-dev/SiaPogoda/releases) | Weather in your city: current conditions and a weekly forecast | C# / Avalonia |
+| **[SiaVolumeControl](https://github.com/SiaGlobe-dev/SiaVolumeControl)** · [releases](https://github.com/SiaGlobe-dev/SiaVolumeControl/releases) | Virtual cable mixer: master volume, peak meter, auto level and a seven-band equalizer | C# / Avalonia |
+| **[SiaRadioPlayer](https://github.com/SiaGlobe-dev/SiaRadioPlayer)** · [releases](https://github.com/SiaGlobe-dev/SiaRadioPlayer/releases) | Internet radio: stations, favourites, volume and audio level | C# / Avalonia |
+| **[SiaBarClock](https://github.com/SiaGlobe-dev/SiaBarClock)** · [releases](https://github.com/SiaGlobe-dev/SiaBarClock/releases) | Large seven-segment clock and date with weather from SiaPogoda | C# / Avalonia |
+| **[SiaActivityWidget](https://github.com/SiaGlobe-dev/SiaActivityWidget)** · [releases](https://github.com/SiaGlobe-dev/SiaActivityWidget/releases) | DeepSeek and OpenCode activity: process load and state indicator | C# / Avalonia |
 
-## CORE-SIADESK — [SiaSetup-CORE-SIADESK.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup-CORE-SIADESK.exe)
+## CORE-SIADESK — [SiaSetup.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup.exe)
 
 | Program | Purpose | Stack |
 |---|---|---|
