@@ -42,7 +42,6 @@ Local deterministic tools for industrial automation, visual control panels and s
 | **[SiaVolumeControl](https://github.com/SiaGlobe-dev/SiaVolumeControl)** · [releases](https://github.com/SiaGlobe-dev/SiaVolumeControl/releases) | Virtual cable mixer: master volume, peak meter, auto level and a seven-band equalizer | C# / Avalonia |
 | **[SiaRadioPlayer](https://github.com/SiaGlobe-dev/SiaRadioPlayer)** · [releases](https://github.com/SiaGlobe-dev/SiaRadioPlayer/releases) | Internet radio: stations, favourites, volume and audio level | C# / Avalonia |
 | **[SiaBarClock](https://github.com/SiaGlobe-dev/SiaBarClock)** · [releases](https://github.com/SiaGlobe-dev/SiaBarClock/releases) | Large seven-segment clock and date with weather from SiaPogoda | C# / Avalonia |
-| **[SiaActivityWidget](https://github.com/SiaGlobe-dev/SiaActivityWidget)** · [releases](https://github.com/SiaGlobe-dev/SiaActivityWidget/releases) | DeepSeek and OpenCode activity: process load and state indicator | C# / Avalonia |
 
 ## CORE-SIADESK — [SiaSetup.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup.exe)
 
