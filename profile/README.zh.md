@@ -42,7 +42,6 @@
 | **[SiaVolumeControl](https://github.com/SiaGlobe-dev/SiaVolumeControl)** · [发布版本](https://github.com/SiaGlobe-dev/SiaVolumeControl/releases) | 虚拟声卡线缆混音器：总音量、峰值条、自动电平与七段均衡器 | C# / Avalonia |
 | **[SiaRadioPlayer](https://github.com/SiaGlobe-dev/SiaRadioPlayer)** · [发布版本](https://github.com/SiaGlobe-dev/SiaRadioPlayer/releases) | 网络电台：电台、收藏、音量与电平 | C# / Avalonia |
 | **[SiaBarClock](https://github.com/SiaGlobe-dev/SiaBarClock)** · [发布版本](https://github.com/SiaGlobe-dev/SiaBarClock/releases) | 大型七段数字时钟和日期，天气来自 SiaPogoda | C# / Avalonia |
-| **[SiaActivityWidget](https://github.com/SiaGlobe-dev/SiaActivityWidget)** · [发布版本](https://github.com/SiaGlobe-dev/SiaActivityWidget/releases) | DeepSeek 与 OpenCode 活动：进程负载与状态指示 | C# / Avalonia |
 
 ## CORE-SIADESK — [SiaSetup.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup.exe)
 
