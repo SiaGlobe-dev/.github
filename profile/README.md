@@ -42,7 +42,6 @@
 | **[SiaVolumeControl](https://github.com/SiaGlobe-dev/SiaVolumeControl)** · [релизы](https://github.com/SiaGlobe-dev/SiaVolumeControl/releases) | Микшер виртуального кабеля: общая громкость, пики, автоуровень и семиполосный эквалайзер | C# / Avalonia |
 | **[SiaRadioPlayer](https://github.com/SiaGlobe-dev/SiaRadioPlayer)** · [релизы](https://github.com/SiaGlobe-dev/SiaRadioPlayer/releases) | Интернет-радио: станции, избранное, громкость и уровень звука | C# / Avalonia |
 | **[SiaBarClock](https://github.com/SiaGlobe-dev/SiaBarClock)** · [релизы](https://github.com/SiaGlobe-dev/SiaBarClock/releases) | Крупные семисегментные часы и дата с погодой от SiaPogoda | C# / Avalonia |
-| **[SiaActivityWidget](https://github.com/SiaGlobe-dev/SiaActivityWidget)** · [релизы](https://github.com/SiaGlobe-dev/SiaActivityWidget/releases) | Активность DeepSeek и OpenCode: загрузка процессов и индикатор состояния | C# / Avalonia |
 
 ## CORE-SIADESK — [SiaSetup.exe](https://siaplc.ru/programs/SiaSetup/SiaSetup.exe)
 
